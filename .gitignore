@@ -1,0 +1,8 @@
+node_modules/
+# 产物与私有映射均不入库（从净源码编译）
+public/dist/
+public/catalog-data.js
+private/
+dist/
+*.map
+public/index.html
